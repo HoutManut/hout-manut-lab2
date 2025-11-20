@@ -1,0 +1,28 @@
+DevOps Lab 2 submission
+
+Part 1: Containerize an application
+In this part, I've learned how to put node applications into a Docker container, and how to manage running containers with `docker ps` or Docker Desktop.
+
+Part 2: Update the application
+In this part, I learned how to rebuild the container after updating and how to manage conflicting containers.
+
+Part 3: Share the application
+I've learned how to upload my project to a Docker repository and run it from the cloud using Play with Docker.
+
+Part 4: Persist the DB
+I learned how to setup volumes to persist my application data.
+
+Part 5: Use bind mounts
+I learned how to use nodemon to automatically rerun my application inside the container as I update the files. And also access the file system inside the container from the terminal.
+
+Part 6: Multi container apps
+I learned how run multiple containers for different services my application rely on, such as MySQL and nicolaka/netshoot.
+
+Part 7: Use Docker Compose
+I learned how use `compose.yaml` file to make running and managing multiple containers into 1 simple command by specifying configurations inside the file.
+
+Part 8: Image-building best practices
+In this part, I've learned the best practices when building or running containers. Such as layering and caching and also how to write Dockerfile for different languages and libraries.
+
+Part 9: What next
+I've learned, through the provided videos, how to put my container to the cloud and Container orchestration.
